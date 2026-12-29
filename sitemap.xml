@@ -159,8 +159,8 @@
   <url>
     <loc>https://saintleger.org/individus/BONTE_Justine_1805.html</loc>
     <lastmod>2026-12-29</lastmod>
-    <changefreq>yearly</changefreq>
-    <priority>0.3</priority>
+    <changefreq>monthly</changefreq>
+    <priority>.5</priority>
   </url>
   <url>
     <loc>https://saintleger.org/individus/BONTE_Louis_1786.html</loc>
@@ -811,18 +811,6 @@
     <priority>0.4</priority>
   </url>
   <url>
-    <loc>https://saintleger.org/individus/DELEMER_Marguerite_1876/Correspondances/1916_Lettres_de_Marguerite.html</loc>
-    <lastmod>2026-12-29</lastmod>
-    <changefreq>yearly</changefreq>
-    <priority>0.4</priority>
-  </url>
-  <url>
-    <loc>https://saintleger.org/individus/DELEMER_Marguerite_1876/Correspondances/1918_Lettres_de_Marguerite_depuis_Holzminden.html</loc>
-    <lastmod>2026-12-29</lastmod>
-    <changefreq>yearly</changefreq>
-    <priority>0.4</priority>
-  </url>
-  <url>
     <loc>https://saintleger.org/individus/DELEMER_Marguerite_1876/Guerre/1922-06-14_Le_Grand_echo_du_Nord.html</loc>
     <lastmod>2026-12-29</lastmod>
     <changefreq>yearly</changefreq>
@@ -833,12 +821,6 @@
     <lastmod>2026-12-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>.5</priority>
-  </url>
-  <url>
-    <loc>https://saintleger.org/individus/DELEMER_Marguerite_1876/Recits/07a-_Biographie_dAndre_Saint-Leger.html</loc>
-    <lastmod>2026-12-29</lastmod>
-    <changefreq>yearly</changefreq>
-    <priority>0.6</priority>
   </url>
   <url>
     <loc>https://saintleger.org/individus/DELEMER_Marguerite_1876/Recits/1917_Journal_de_la_premiere_guerre_mondiale_de_Marguerite_Delemer.html</loc>
@@ -2329,12 +2311,6 @@
     <priority>.5</priority>
   </url>
   <url>
-    <loc>https://saintleger.org/individus/LONGHAYE_Auguste_1812/Recits/1947-08-20_Memoires_dAndre_Saint-Leger.html</loc>
-    <lastmod>2026-12-29</lastmod>
-    <changefreq>yearly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
     <loc>https://saintleger.org/individus/LONGHAYE_Auguste_1812/Recits/Economie_sociale_par_Auguste_Longhaye.html</loc>
     <lastmod>2026-12-29</lastmod>
     <changefreq>yearly</changefreq>
@@ -2481,8 +2457,8 @@
   <url>
     <loc>https://saintleger.org/individus/MARIAGE_Clemence_1825.html</loc>
     <lastmod>2026-12-29</lastmod>
-    <changefreq>yearly</changefreq>
-    <priority>0.3</priority>
+    <changefreq>monthly</changefreq>
+    <priority>.5</priority>
   </url>
   <url>
     <loc>https://saintleger.org/individus/MARIAGE_Jean_1766.html</loc>
@@ -2499,8 +2475,8 @@
   <url>
     <loc>https://saintleger.org/individus/MARIAGE_Louis_1790.html</loc>
     <lastmod>2026-12-29</lastmod>
-    <changefreq>yearly</changefreq>
-    <priority>0.3</priority>
+    <changefreq>monthly</changefreq>
+    <priority>.5</priority>
   </url>
   <url>
     <loc>https://saintleger.org/individus/MARQUANT_DE_SAINT-VENANT_Marguerite_1385.html</loc>
@@ -3979,12 +3955,6 @@
     <priority>.5</priority>
   </url>
   <url>
-    <loc>https://saintleger.org/individus/SAINT-LEGER_Georges_1844/Recits/1947-08-20_Memoires_dAndre_Saint-Leger.html</loc>
-    <lastmod>2026-12-29</lastmod>
-    <changefreq>yearly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
     <loc>https://saintleger.org/individus/SAINT-LEGER_Georges_1844/Recits/2025-_Biographie_de_Georges_Saint-Leger.html</loc>
     <lastmod>2026-12-29</lastmod>
     <changefreq>yearly</changefreq>
@@ -4075,12 +4045,6 @@
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://saintleger.org/individus/SAINT-LEGER_Philippe_1787/Recits/1947-08-20_Memoires_dAndre_Saint-Leger.html</loc>
-    <lastmod>2026-12-29</lastmod>
-    <changefreq>yearly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
     <loc>https://saintleger.org/individus/SAINT-LEGER_Philippe_1787/Recits/2025-_Biographie_de_Philippe_Saint-Leger.html</loc>
     <lastmod>2026-12-29</lastmod>
     <changefreq>yearly</changefreq>
@@ -4099,10 +4063,10 @@
     <priority>0.3</priority>
   </url>
   <url>
-    <loc>https://saintleger.org/individus/SAINT-LEGER_Pierre.html</loc>
+    <loc>https://saintleger.org/individus/SAINT-LEGER_Pierre-Hippolyte_1791.html</loc>
     <lastmod>2026-12-29</lastmod>
-    <changefreq>yearly</changefreq>
-    <priority>0.3</priority>
+    <changefreq>monthly</changefreq>
+    <priority>.5</priority>
   </url>
   <url>
     <loc>https://saintleger.org/individus/SAINT-LEGER_Pierre-Joseph_1756.html</loc>
@@ -4169,12 +4133,6 @@
     <lastmod>2026-12-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>.5</priority>
-  </url>
-  <url>
-    <loc>https://saintleger.org/individus/SAINT-LEGER_Victor_1818/Recits/1947-08-20_Memoires_dAndre_Saint-Leger.html</loc>
-    <lastmod>2026-12-29</lastmod>
-    <changefreq>yearly</changefreq>
-    <priority>0.6</priority>
   </url>
   <url>
     <loc>https://saintleger.org/individus/SAINT-LEGER_Victor_1818/Recits/2025-_Biographie_de_Victor_Saint-Leger.html</loc>
@@ -4761,8 +4719,8 @@
   <url>
     <loc>https://saintleger.org/individus/VAN_DE_WEGHE_Virginie_1825.html</loc>
     <lastmod>2026-12-29</lastmod>
-    <changefreq>yearly</changefreq>
-    <priority>0.3</priority>
+    <changefreq>monthly</changefreq>
+    <priority>.5</priority>
   </url>
   <url>
     <loc>https://saintleger.org/individus/VERDIER_Claude.html</loc>

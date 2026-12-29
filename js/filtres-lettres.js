@@ -18,7 +18,9 @@
 
   // Libellés des thèmes. Un libellé présent dans correspondants.json l'emporte.
   var LIBELLES_THEMES = {
-    roches: "École des Roches"
+    roches: "École des Roches",
+    holzminden: "Holzminden",
+    "courrier-marguerite": "Courrier de Marguerite depuis Lille"
   };
 
   function init() {
