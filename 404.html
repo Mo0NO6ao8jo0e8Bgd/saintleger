@@ -69,7 +69,8 @@
         .then(mapping => {
             const target = mapping[path];
             console.log("Correspondance :", target);
-            if (target) {
+            // target !== path : évite une boucle si une adresse est redirigée vers elle-même
+            if (target && target !== path) {
                 // 1. Canonical → indique à Google la vraie URL à indexer
                 const canonical = document.createElement('link');
                 canonical.rel = 'canonical';
